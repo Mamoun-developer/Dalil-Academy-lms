@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="DalilAcademy.Api/DalilAcademy.Api.csproj" />
+  <Project Path="DalilAcademy.Core/DalilAcademy.Core.csproj" Id="689b4744-fb96-49bf-af3c-0f29110ee9f8" />
+  <Project Path="DalilAcadmy.Infra/DalilAcadmy.Infra.csproj" Id="4be627ab-0917-4e20-a733-aae593f40cf5" />
+</Solution>

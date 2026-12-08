@@ -1,0 +1,6 @@
+@DalilAcademy.Api_HostAddress = http://localhost:5078
+
+GET {{DalilAcademy.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
