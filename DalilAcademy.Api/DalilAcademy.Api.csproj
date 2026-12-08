@@ -28,4 +28,6 @@
     <ProjectReference Include="..\DalilAcadmy.Infra\DalilAcadmy.Infra.csproj" />
   </ItemGroup>
 
+  <ProjectExtensions><VisualStudio><UserProperties appsettings_1example_1json__JsonSchema="" /></VisualStudio></ProjectExtensions>
+
 </Project>
